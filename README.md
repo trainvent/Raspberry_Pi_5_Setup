@@ -16,7 +16,9 @@ Start by installing Raspberry Pi OS Lite with SSH enabled. Continue once you can
 Full documentation: **[docs.trainvent.com](https://docs.trainvent.com/raspberry-pi/pi-5-case)**
 
 - [Case build guide](https://docs.trainvent.com/raspberry-pi/pi-5-case/build-guide)
-- [Fan-control guide](https://docs.trainvent.com/raspberry-pi/pi-5-case/fan-control)
+- [Fan control with night switching](https://docs.trainvent.com/raspberry-pi/pi-5-case/fan-control)
+- [Simple PWM fan control — LEDs always on](https://docs.trainvent.com/raspberry-pi/pi-5-case/fan-control-pwm)
+- [Project ideas: backups, Pi-hole and OpenCCU](https://docs.trainvent.com/raspberry-pi/pi-5-case/project-ideas)
 
 ## 🇩🇪 Deutsch
 
@@ -34,4 +36,6 @@ Installiere zunächst Raspberry Pi OS Lite mit aktiviertem SSH. Fahre fort, soba
 Vollständige Dokumentation: **[docs.trainvent.com](https://docs.trainvent.com/de/raspberry-pi/pi-5-case)**
 
 - [Bauanleitung für das Gehäuse](https://docs.trainvent.com/de/raspberry-pi/pi-5-case/build-guide)
-- [Anleitung zur Lüftersteuerung](https://docs.trainvent.com/de/raspberry-pi/pi-5-case/fan-control)
+- [Lüftersteuerung mit Nachtabschaltung](https://docs.trainvent.com/de/raspberry-pi/pi-5-case/fan-control)
+- [Einfache PWM-Lüftersteuerung — LEDs dauerhaft an](https://docs.trainvent.com/de/raspberry-pi/pi-5-case/fan-control-pwm)
+- [Nutzungsideen: Backups, Pi-hole und OpenCCU](https://docs.trainvent.com/de/raspberry-pi/pi-5-case/project-ideas)
