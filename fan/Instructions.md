@@ -1,6 +1,6 @@
 # Fan Control Guide
 
-This guide explains how to connect a PWM fan so its LEDs can be switched off and its speed can be automatically throttled. It is not essential, but it is convenient when the Raspberry Pi is in your bedroom.
+This setup switches the fan on and off according to CPU temperature and lets you switch its LEDs off at night. The `gpio-fan` overlay does not regulate fan speed.
 
 ## Parts
 
@@ -37,3 +37,5 @@ Then add the following entries:
 ```
 
 Now you can sleep peacefully, even with a Raspberry Pi and its fans running in your bedroom. :-)
+
+Reference: [Raspberry Pi `gpio-fan` overlay](https://github.com/raspberrypi/firmware/blob/master/boot/overlays/README#L1553).
